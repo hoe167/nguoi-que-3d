@@ -1,0 +1,178 @@
+{
+  "slug": "vi-sao-troi-xanh",
+  "ten": "Vì sao bầu trời màu xanh?",
+  "kieu": "ke_chuyen",
+  "phu_de": true,
+  "giong": {"ten": "Ngọc Huyền", "toc_do": 1.08, "nghi": 0.1},
+  "nhac": {"file": "vui", "am_luong": 0.13},
+  "canh_quay": [
+    {
+      "loi": "Vì sao bầu trời lại màu xanh, mà không phải tím hay đỏ?",
+      "canh": "lang",
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "minh", "x": -0.55, "z": 1, "lam": "chi_len", "mat": "ngac"},
+        {"id": "na", "x": 0.75, "z": 1, "lam": "nghi", "mat": "nghi", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "trau", "x": 1.7, "z": -3, "xoay": 180},
+        {"loai": "bien", "x": 0, "z": -2, "y": 3.55, "chu": "VÌ SAO?", "luc": "@xanh", "rong": 2.4, "cao": 0.8}
+      ],
+      "tieng": [
+        {"am": "chim", "to": 0.3, "ca_canh": true}
+      ]
+    },
+    {
+      "loi": "Nắng nhìn thì trắng, nhưng bên trong có đủ các màu.",
+      "canh": "vu_tru",
+      "chuyen": "zoom",
+      "nguoi": [
+        {"id": "giao_su", "x": 1.15, "z": 1, "lam": "chi", "mat": "vui", "y": -2.2, "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "mat_troi", "x": -0.75, "z": 0, "y": 2.2, "r": 0.75, "mat": "vui"},
+        {"loai": "tia_mau", "tu": [-0.6,1.2,0.3], "den": [-1.7,-2.6,0.3], "mau": "#ff4b3e", "bo": 0.62, "bien": 0.07, "luc": "@bên+0.00", "trong": 0.5},
+        {"loai": "tia_mau", "tu": [-0.54,1.2,0.3], "den": [-1.18,-2.6,0.3], "mau": "#ff9a2e", "bo": 0.55, "bien": 0.07, "luc": "@bên+0.12", "trong": 0.5},
+        {"loai": "tia_mau", "tu": [-0.48,1.2,0.3], "den": [-0.6599999999999999,-2.6,0.3], "mau": "#ffe03b", "bo": 0.48, "bien": 0.07, "luc": "@bên+0.24", "trong": 0.5},
+        {"loai": "tia_mau", "tu": [-0.42,1.2,0.3], "den": [-0.1399999999999999,-2.6,0.3], "mau": "#46d160", "bo": 0.41, "bien": 0.07, "luc": "@bên+0.36", "trong": 0.5},
+        {"loai": "tia_mau", "tu": [-0.36,1.2,0.3], "den": [0.3800000000000001,-2.6,0.3], "mau": "#3aa0ff", "bo": 0.33999999999999997, "bien": 0.07, "luc": "@bên+0.48", "trong": 0.5},
+        {"loai": "tia_mau", "tu": [-0.3,1.2,0.3], "den": [0.9000000000000001,-2.6,0.3], "mau": "#8a5bff", "bo": 0.26999999999999996, "bien": 0.07, "luc": "@bên+0.60", "trong": 0.5}
+      ]
+    },
+    {
+      "loi": "Khi bay vào bầu khí quyển, nắng va phải vô số phân tử khí li ti.",
+      "canh": "bau_troi",
+      "chuyen": "mo",
+      "nguoi": [
+        {"id": "na", "x": 1.15, "z": 0, "lam": "reo", "mat": "vui", "y": 5.3}
+      ],
+      "do_vat": [
+        {"loai": "khinh_khi_cau", "x": 1.15, "z": -0.15, "y": 4.7},
+        {"loai": "phan_tu", "x": -1.3, "z": 0.4, "y": 8.7, "khi": "N2", "nhan": true, "hien": "@phân", "mat": "vui"},
+        {"loai": "phan_tu", "x": -0.6, "z": 0.8, "y": 7.2, "khi": "O2", "nhan": true, "hien": "@tử", "mat": "vui"},
+        {"loai": "phan_tu", "x": -1.6, "z": 0.4, "y": 6, "khi": "N2", "hien": "@khí#2"},
+        {"loai": "phan_tu", "x": -0.2, "z": -1, "y": 9.5, "khi": "O2", "hien": "@li"},
+        {"loai": "phan_tu", "x": -0.5, "z": -1, "y": 5.5, "khi": "N2", "hien": "@ti"},
+        {"loai": "tia_mau", "x": 0, "z": 0, "tu": [-2.4,11,0.2], "den": [-0.6,7.6,0.2], "mau": "#fff3b0", "bo": 0.5, "bien": 0.06, "luc": "@nắng", "day": 0.05}
+      ]
+    },
+    {
+      "loi": "Màu đỏ có bước sóng dài, nên cứ thế đi thẳng.",
+      "canh": "bau_troi",
+      "may": "trung",
+      "nguoi": [
+        {"id": "giao_su", "x": 1.2, "z": 0.6, "lam": "noi", "mat": "cuoi", "y": 5.1, "noi": true, "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "may", "x": 1.2, "z": 0.3, "y": 4.75, "co_lon": 0.62},
+        {"loai": "phan_tu", "x": -1.3, "z": -0.3, "y": 8.1, "khi": "N2"},
+        {"loai": "phan_tu", "x": -0.4, "z": -0.3, "y": 6.7, "khi": "O2"},
+        {"loai": "phan_tu", "x": 0.5, "z": -0.6, "y": 8.4, "khi": "N2"},
+        {"loai": "tia_mau", "tu": [-2.6,9.2,0.5], "den": [2.6,7.4,0.5], "mau": "#ff3d30", "bo": 1.15, "bien": 0.13, "luc": "@sóng+0", "trong": 0.7},
+        {"loai": "tia_mau", "tu": [-2.6,8.7,0.5], "den": [2.6,6.9,0.5], "mau": "#ff3d30", "bo": 1.15, "bien": 0.13, "luc": "@sóng+0.15", "trong": 0.7},
+        {"loai": "tia_mau", "tu": [-2.6,8.2,0.5], "den": [2.6,6.4,0.5], "mau": "#ff3d30", "bo": 1.15, "bien": 0.13, "luc": "@sóng+0.3", "trong": 0.7}
+      ],
+      "tieng": [
+        {"am": "vut", "luc": "@sóng", "to": 0.6}
+      ]
+    },
+    {
+      "loi": "Còn màu xanh sóng ngắn, bị bắn tung toé khắp nơi.",
+      "canh": "bau_troi",
+      "may": "trung",
+      "rung": 0.15,
+      "nguoi": [
+        {"id": "giao_su", "x": 1.2, "z": 0.6, "lam": "so", "mat": "ngac", "y": 5.1, "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "may", "x": 1.2, "z": 0.3, "y": 4.75, "co_lon": 0.62},
+        {"loai": "phan_tu", "x": -0.2, "z": 0.2, "y": 7.7, "khi": "N2", "mat": "vui", "co_lon": 1.3},
+        {"loai": "tia_mau", "tu": [-2.6,9.6,0.5], "den": [-0.35,7.9,0.5], "mau": "#2f8dff", "bo": 0.3, "bien": 0.08, "luc": "@xanh", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [0,7.7,0.5], "den": [2.4,9.4,0.5], "mau": "#2f7dff", "bo": 0.3, "bien": 0.08, "luc": "@bắn+0.00", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [0,7.7,0.5], "den": [2.6,7.6,0.5], "mau": "#4aa8ff", "bo": 0.3, "bien": 0.08, "luc": "@bắn+0.07", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [0,7.7,0.5], "den": [-2.5,7.2,0.5], "mau": "#2f7dff", "bo": 0.3, "bien": 0.08, "luc": "@bắn+0.14", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [0,7.7,0.5], "den": [-1.8,5.2,0.5], "mau": "#4aa8ff", "bo": 0.3, "bien": 0.08, "luc": "@bắn+0.21", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [0,7.7,0.5], "den": [0.4,10.6,0.5], "mau": "#2f7dff", "bo": 0.3, "bien": 0.08, "luc": "@bắn+0.28", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [0,7.7,0.5], "den": [0.3,5,0.5], "mau": "#4aa8ff", "bo": 0.3, "bien": 0.08, "luc": "@bắn+0.35", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [0,7.7,0.5], "den": [-1.2,10.5,0.5], "mau": "#2f7dff", "bo": 0.3, "bien": 0.08, "luc": "@bắn+0.42", "trong": 0.4}
+      ],
+      "tieng": [
+        {"am": "dap", "luc": "@bắn", "to": 0.8}
+      ]
+    },
+    {
+      "loi": "Thế là nhìn hướng nào, ta cũng gặp màu xanh.",
+      "canh": "pho",
+      "chuyen": "zoom",
+      "may": ["thap", "rong"],
+      "nguoi": [
+        {"id": "linh", "x": -1.2, "z": 0.3, "lam": "chi_len", "mat": "vui"},
+        {"id": "bep_truong", "x": 1.25, "z": 0.1, "lam": "chi_len", "mat": "ngac", "quay": -1},
+        {"id": "na", "x": 0.1, "z": 1.1, "lam": "nhay", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ]
+    },
+    {
+      "loi": "Tím thì sao? Nắng vốn có ít tím hơn, mà mắt người cũng kém nhạy với tím.",
+      "canh": "van_phong",
+      "chuyen": "mo",
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "giao_su", "x": -0.95, "z": 0.9, "lam": [[0, "nghi"], ["@nắng", "cam_bien"]], "mat": [[0, "nghi"], ["@nắng", "cuoi"]], "chu": "TÍM: ÍT", "noi": true},
+        {"id": "minh", "x": 1.15, "z": 0.6, "lam": [[0, "nhun_vai"], ["@mắt", "nghi"]], "mat": "ngac", "quay": -1}
+      ]
+    },
+    {
+      "loi": "Đến chiều, nắng phải đi đường xa hơn, màu xanh rơi rụng gần hết, ",
+      "canh": "bien",
+      "troi": [[0, "sang"], [0.3, "chieu"]],
+      "chuyen": "mo",
+      "nguoi": [
+        {"id": "ba_tu", "x": -1.1, "z": 0.5, "lam": "ngoi", "mat": "cuoi"},
+        {"id": "na", "x": -0.6, "z": 1.2, "lam": "di", "mat": "vui", "toi": {"x": 1.3, "trong": 3.5}}
+      ],
+      "do_vat": [
+        {"loai": "ghe", "x": -1.2, "z": 0.2, "mau": "#e5793b"},
+        {"loai": "mat_troi", "x": 0.5, "z": -26, "y": 3.4, "r": 1.7}
+      ],
+      "tieng": [
+        {"am": "song", "to": 0.5}
+      ]
+    },
+    {
+      "loi": "chỉ còn cam và đỏ chạm tới mắt mình.",
+      "canh": "bien",
+      "troi": "nong",
+      "may": ["trung", "gan"],
+      "nguoi": [
+        {"id": "ba_tu", "x": -0.95, "z": 0.5, "lam": "ngoi", "mat": "vui"},
+        {"id": "na", "x": 0.75, "z": 1, "lam": "chi_len", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "ghe", "x": -1.05, "z": 0.2, "mau": "#e5793b"},
+        {"loai": "mat_troi", "x": 0.5, "z": -26, "y": 2.6, "r": 1.9}
+      ]
+    },
+    {
+      "loi": "Lần tới ngắm hoàng hôn, nhớ kể cho người bên cạnh nghe nhé!",
+      "canh": "bien",
+      "troi": "chieu",
+      "nghi": 0.8,
+      "may": ["trung", "rong"],
+      "nguoi": [
+        {"id": "ba_tu", "x": -1.1, "z": 0.4, "lam": "vay_tay", "mat": "vui"},
+        {"id": "minh", "x": 0, "z": 1.1, "lam": "nhay", "mat": "vui"},
+        {"id": "na", "x": 1.1, "z": 0.7, "lam": "reo", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "mat_troi", "x": 0.5, "z": -26, "y": 2.2, "r": 1.9, "mat": "vui"}
+      ],
+      "tieng": [
+        {"am": "tada", "luc": "@nhé", "to": 0.6}
+      ]
+    }
+  ]
+}

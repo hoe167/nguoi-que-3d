@@ -1,0 +1,342 @@
+[
+ {
+  "ten": "vui",
+  "loai": "nhac",
+  "file": "public/am-thanh/nhac/vui.mp3",
+  "tac_gia": "TinyWorlds",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/happy-adventure-loop",
+  "giay": 46.785306,
+  "sha256": "50aa6a32625fe8565403a0c8ceb772d7fb500b9267d0019eacfe0fc742b6c73d"
+ },
+ {
+  "ten": "chill",
+  "loai": "nhac",
+  "file": "public/am-thanh/nhac/chill.mp3",
+  "tac_gia": "isaiah658",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/chill-lofi-inspired",
+  "giay": 123.193469,
+  "sha256": "1796a480e3db0c02d5e58059b2ae7cfbeab344f95e0443496790da022cbe91b5"
+ },
+ {
+  "ten": "to_mo",
+  "loai": "nhac",
+  "file": "public/am-thanh/nhac/to_mo.mp3",
+  "tac_gia": "PolygonDan",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/cc0-mystery",
+  "giay": 38.063575,
+  "sha256": "05bbd043f614fd8a945f0a902fa348843f6b13e4d330aa72dd4c44fa7ee48618"
+ },
+ {
+  "ten": "am_ap",
+  "loai": "nhac",
+  "file": "public/am-thanh/nhac/am_ap.ogg",
+  "tac_gia": "SeventhSeeker",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/apple-cider",
+  "giay": 199.837506,
+  "sha256": "29dfe7f2491fa2cabd159db70db868445be253e395db5f75b30b3113f798f4ca"
+ },
+ {
+  "ten": "tuoi_sang",
+  "loai": "nhac",
+  "file": "public/am-thanh/nhac/tuoi_sang.mp3",
+  "tac_gia": "looneybits",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/bossa-nova",
+  "giay": 59.61145,
+  "sha256": "0ee835fd279ac5fa15f9346744cbafc2ba800c1c0671b78ca9abe2b4353402f7"
+ },
+ {
+  "ten": "dong_que",
+  "loai": "nhac",
+  "file": "public/am-thanh/nhac/dong_que.mp3",
+  "tac_gia": "mishonis",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/meadow-thoughts",
+  "giay": 149.786063,
+  "sha256": "e172ee5e42d34b7afa0f4d2e78ebd503d7b7665a33906d3c4797eda42d47b631"
+ },
+ {
+  "ten": "vut",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/vut.flac",
+  "tac_gia": "qubodup",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+  "giay": 0.276825,
+  "sha256": "6bacb655b1b6e6669f5b1eb44e7eaea1219b185539486c08e11240193391ebd5"
+ },
+ {
+  "ten": "vut_nhe",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/vut_nhe.flac",
+  "tac_gia": "qubodup",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+  "giay": 0.298163,
+  "sha256": "b475a668c84b3ed78f144793ab328b38d8c4093ceb50df546e91d2af349304f2"
+ },
+ {
+  "ten": "vut_manh",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/vut_manh.flac",
+  "tac_gia": "qubodup",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes",
+  "giay": 0.447506,
+  "sha256": "a1c28eddda0cc420159805dc8876fa0938ba1b1a36e6d6159b6bb034ca69d79c"
+ },
+ {
+  "ten": "pop",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/pop.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/interface-sounds",
+  "giay": 0.191088,
+  "sha256": "4ac4d1cef7e936965cbf795852ca2020300b9e2ba7daa59f2bf4f1f7bf416218"
+ },
+ {
+  "ten": "bup",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/bup.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/interface-sounds",
+  "giay": 0.122834,
+  "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710"
+ },
+ {
+  "ten": "cham",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/cham.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/interface-sounds",
+  "giay": 0.010023,
+  "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+ },
+ {
+  "ten": "go",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/go.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/interface-sounds",
+  "giay": 0.02322,
+  "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+ },
+ {
+  "ten": "dung",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/dung.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/interface-sounds",
+  "giay": 0.539002,
+  "sha256": "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c"
+ },
+ {
+  "ten": "sai",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/sai.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/interface-sounds",
+  "giay": 0.102698,
+  "sha256": "0b574cea597d96507e782ae9764f88482ce49f46e931e57054bf7150047f2d69"
+ },
+ {
+  "ten": "mo",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/mo.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/interface-sounds",
+  "giay": 0.379955,
+  "sha256": "f050b3bb77cb0b901bc8df43d2cc1872c353aebae10b4030cf8ae681726ad343"
+ },
+ {
+  "ten": "ngan",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/ngan.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/interface-sounds",
+  "giay": 0.125306,
+  "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49"
+ },
+ {
+  "ten": "uych",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/uych.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://kenney.nl/assets/impact-sounds",
+  "giay": 0.572041,
+  "sha256": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6"
+ },
+ {
+  "ten": "cop",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/cop.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://kenney.nl/assets/impact-sounds",
+  "giay": 0.332676,
+  "sha256": "15271dbe8e2872dbb0ff1aeb7b12b2d2b92b7c1951c88532b9ab9158c36dfc73"
+ },
+ {
+  "ten": "cuoc",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/cuoc.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://kenney.nl/assets/impact-sounds",
+  "giay": 0.86941,
+  "sha256": "61235a18de3f3d92118235398222dbf51d448f1be70b1c8bc962b10b86f2d9c6"
+ },
+ {
+  "ten": "dap",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/dap.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://kenney.nl/assets/impact-sounds",
+  "giay": 0.404603,
+  "sha256": "e71d23abcc3f10d9d6bc9615b2a431fff70b12333a5fcdd9964457564ace4349"
+ },
+ {
+  "ten": "chuong",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/chuong.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://kenney.nl/assets/impact-sounds",
+  "giay": 0.697279,
+  "sha256": "a4171ed1a4a17fb858a38de1c59b5b42e50d8f046c525706c0e3ac8671f189f5"
+ },
+ {
+  "ten": "buoc",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/buoc.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://kenney.nl/assets/impact-sounds",
+  "giay": 0.107642,
+  "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d"
+ },
+ {
+  "ten": "tada",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/tada.ogg",
+  "tac_gia": "Kenney",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/85-short-music-jingles",
+  "giay": 0.745737,
+  "sha256": "889d4c2b76c7edd63138b3a976c3f7337aaba3de90019d19bca70ec958c93014"
+ },
+ {
+  "ten": "gio",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/gio.wav",
+  "tac_gia": "Tự tạo bằng numpy cho dự án này",
+  "giay_phep": "CC0-1.0",
+  "nguon": "tự tạo",
+  "giay": 8,
+  "sha256": "e8bfcb19877882f5b0296ecb01a56ab1a8782873cc78af2868776f9f855c3ac2"
+ },
+ {
+  "ten": "chim",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/chim.ogg",
+  "tac_gia": "Spring Spring",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/birds-and-wind-ambient-birds-wind-and-synth",
+  "giay": 83.781814,
+  "sha256": "28f99f536a0772d80052f03bcb22c9ed8fd7c6e4db7f2e8356efcf26a8e24f01"
+ },
+ {
+  "ten": "lua",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/lua.ogg",
+  "tac_gia": "OpenGameArt 'Fire Crackling' (user stoner-games; trang nguon co the liet ke them AntumDeluge)",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/fire-crackling",
+  "giay": 3.545397,
+  "sha256": "f922929805bc6afdf0a35727fa3998033db544c1b6f62ed3aeab94341ed6ddeb"
+ },
+ {
+  "ten": "song",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/song.flac",
+  "tac_gia": "jasinski",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/beach-ocean-waves",
+  "giay": 4,
+  "sha256": "fcfca178eca2eac536e8c2a4ed5cf8096e44c921acd587047b3d9f1d7845435c"
+ },
+ {
+  "ten": "mua",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/mua.ogg",
+  "tac_gia": "kresiek-the-furry",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/amb-rain-loop-1",
+  "giay": 88.611967,
+  "sha256": "ae578791d46218d180a0e3aebefb5d621dbdd3f1627899c25210379f57d480b0"
+ },
+ {
+  "ten": "bong_bong",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/bong_bong.ogg",
+  "tac_gia": "rubberduck",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+  "giay": 0.360354,
+  "sha256": "7992a1a4637ea727b177b3edbc086ec280167d67a8fad010bb8fb58893b2e2f2"
+ },
+ {
+  "ten": "toe_nuoc",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/toe_nuoc.ogg",
+  "tac_gia": "rubberduck",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+  "giay": 1.381083,
+  "sha256": "156f4df0fa1a552d1c4e451284a55000417ea871954dc4b5e0d4302a49e228a8"
+ },
+ {
+  "ten": "tich_tac",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/tich_tac.ogg",
+  "tac_gia": "AntumDeluge",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/ticking-clock-0",
+  "giay": 4.001088,
+  "sha256": "d8d303624616ab9be2e47d6612fd1f5322425be626d2b4ac62482634f0e5ed13"
+ },
+ {
+  "ten": "tim_dap",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/tim_dap.flac",
+  "tac_gia": "Independent.nu",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/heartbeat-single-sound",
+  "giay": 4.441882,
+  "sha256": "7fe0850daa5c92c6a204fbb0a719ee8f8d2979e3416033d796abd6e30f3c118a"
+ },
+ {
+  "ten": "bao_dong",
+  "loai": "tieng",
+  "file": "public/am-thanh/tieng/bao_dong.ogg",
+  "tac_gia": "yd",
+  "giay_phep": "CC0-1.0",
+  "nguon": "https://opengameart.org/content/short-alarm",
+  "giay": 1.706712,
+  "sha256": "dc76a67748c9cef0b91913fafbe47cf8ee4499c4f813dbe12e028d2806f1eab8"
+ }
+]

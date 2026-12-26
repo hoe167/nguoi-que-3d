@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+output/
+.tmp/
+.cache-giong/
+.cache/
+public/tap/
+tap/*/tieng-da-dung.txt
+# riêng từng máy
+cau-hinh.json
+CLAUDE.local.md
+.claude/settings.local.json
+# clip tham khảo của người khác, không phát tán
+clip-mau/
+__pycache__/
+*.log

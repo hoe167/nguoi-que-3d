@@ -1,0 +1,165 @@
+{
+  "slug": "anh-mau",
+  "ten": "Ảnh mẫu",
+  "canh_quay": [
+    {
+      "dai": 1,
+      "canh": "pho",
+      "troi": "sang",
+      "may": "trung",
+      "nguoi": [
+        {"id": "ship", "x": -0.8, "z": 0.8, "lam": "chay", "mat": "ngac"},
+        {"id": "bao_ve", "x": 0.9, "z": 0.3, "lam": "chi", "mat": "gian", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "lang",
+      "troi": "sang",
+      "may": "trung",
+      "nguoi": [
+        {"id": "bac_ba", "x": -0.8, "z": 0.8, "lam": "cuoc", "mat": "cuoi"},
+        {"id": "na", "x": 0.8, "z": 1, "lam": "reo", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "trau", "x": 1.4, "z": -2.4, "xoay": 180}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "phong_ngu",
+      "troi": "phong",
+      "may": "trung",
+      "nguoi": [
+        {"id": "ba_tu", "x": -1.15, "z": 1, "lam": "doc_sach", "mat": "cuoi"}
+      ],
+      "do_vat": [
+        {"loai": "trai_dat", "x": 0, "z": -1.15, "y": 1.42, "mat": "ngu"},
+        {"loai": "chan", "x": 0, "z": -0.9}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "nha_may",
+      "troi": "chieu",
+      "may": "trung",
+      "nguoi": [
+        {"id": "tho_hai", "x": -1, "z": 0.9, "lam": "xuc", "mat": "met"},
+        {"id": "minh", "x": 1.1, "z": 0.5, "lam": "so", "mat": "so"}
+      ],
+      "do_vat": [
+        {"loai": "dong_than", "x": 0.2, "z": 0.8}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "vu_tru",
+      "troi": "vu_tru",
+      "may": "trung",
+      "nguoi": [
+        {"id": "na", "x": -0.7, "z": 1, "lam": "reo", "mat": "vui", "y": -1.2}
+      ],
+      "do_vat": [
+        {"loai": "ten_lua", "x": 0.9, "z": 0, "y": -0.6, "co_lon": 1.3}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "bien",
+      "troi": "chieu",
+      "may": "trung",
+      "nguoi": [
+        {"id": "ba_tu", "x": -0.8, "z": 0.6, "lam": "uong", "mat": "vui"},
+        {"id": "co_ut", "x": 0.8, "z": 0.6, "lam": "vay_tay", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "mat_troi", "x": 0.3, "z": -26, "y": 3, "r": 1.8, "mat": "vui"}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "pho",
+      "troi": "tuyet",
+      "may": "trung",
+      "nguoi": [
+        {"id": "bep_truong", "x": -0.7, "z": 0.8, "lam": "lanh", "mat": "so"},
+        {"id": "linh", "x": 0.8, "z": 0.6, "lam": "lanh", "mat": "so"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "tuyet_roi", "x": 0, "z": 0},
+        {"loai": "canh_cut", "x": 0, "z": 1.6}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "bau_troi",
+      "troi": "sang",
+      "may": "trung",
+      "nguoi": [
+        {"id": "giao_su", "x": 0.7, "z": 0, "lam": "chi", "mat": "vui", "y": 5.4, "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "khinh_khi_cau", "x": 0.7, "z": -0.15, "y": 5},
+        {"loai": "phan_tu", "x": -1, "z": 0.5, "y": 7.6, "khi": "CO2", "mat": "vui"},
+        {"loai": "phan_tu", "x": -0.9, "z": 0.5, "y": 6.2, "khi": "H2O", "mat": "vui"}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "van_phong",
+      "troi": "phong_sang",
+      "may": "trung",
+      "nguoi": [
+        {"id": "minh", "x": -0.9, "z": 0.9, "lam": "nghi", "mat": "nghi"},
+        {"id": "linh", "x": 0.9, "z": 0.7, "lam": "cam_bien", "mat": "vui", "chu": "Ý HAY!"}
+      ],
+      "do_vat": []
+    },
+    {
+      "dai": 1,
+      "canh": "pho",
+      "troi": "dem",
+      "may": "trung",
+      "nguoi": [
+        {"id": "bac_ba", "x": -0.8, "z": 0.8, "lam": "phat_loa", "mat": "vui"},
+        {"id": "na", "x": 0.8, "z": 0.9, "lam": "so", "mat": "ngac"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "pho",
+      "troi": "mua",
+      "may": "trung",
+      "nguoi": [
+        {"id": "ship", "x": 0, "z": 0.9, "lam": "chay", "mat": "met"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "mua", "x": 0, "z": 0}
+      ]
+    },
+    {
+      "dai": 1,
+      "canh": "lang",
+      "troi": "nong",
+      "may": "trung",
+      "nguoi": [
+        {"id": "bac_ba", "x": -0.7, "z": 0.8, "lam": "nong", "mat": "met"},
+        {"id": "na", "x": 0.8, "z": 0.9, "lam": "uong", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "trau", "x": 1.4, "z": -2.4, "xoay": 180},
+        {"loai": "hoi_nong", "x": 0, "z": 0}
+      ]
+    }
+  ]
+}

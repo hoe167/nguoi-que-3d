@@ -1,0 +1,635 @@
+{
+  "slug": "cach-lam-clip",
+  "ten": "Cách làm clip người que trong thế giới 3D",
+  "kieu": "giai_thich",
+  "phu_de": false,
+  "giong": {"ten": "Thiện Minh", "toc_do": 1.12, "nghi": 0.08},
+  "nhac": {"file": "chill", "am_luong": 0.17},
+  "canh_quay": [
+    {
+      "loi": "Mấy clip hoạt hình người que như này, ",
+      "canh": "pho",
+      "may": ["can:na", "trung"],
+      "nguoi": [
+        {"id": "na", "x": 0, "z": 1.2, "lam": "vay_tay", "mat": "vui"},
+        {"id": "ship", "x": -1.3, "z": 0, "lam": "chay", "mat": "ngac"},
+        {"id": "co_ut", "x": 1.3, "z": 0, "lam": "noi", "mat": "cuoi"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Hoạt hình người que", "icon": "phim", "luc": "@hoạt"}
+      ],
+      "tieng": [
+        {"am": "vut_manh", "to": 0.8}
+      ]
+    },
+    {
+      "loi": "xem một cái là khó mà dừng lại được.",
+      "ui": [
+        {"loai": "bo_suu_tap", "anh": ["kho-anh/01.jpg", "kho-anh/02.jpg", "kho-anh/03.jpg", "kho-anh/04.jpg", "kho-anh/05.jpg", "kho-anh/06.jpg", "kho-anh/07.jpg", "kho-anh/08.jpg", "kho-anh/09.jpg", "kho-anh/10.jpg", "kho-anh/11.jpg", "kho-anh/12.jpg"], "nhan": ["Đi xe lên vỉa hè thì sao?", "Vì sao phải cuốc đất?", "Trái Đất cũng cần chăn", "Than đi đâu sau khi cháy?", "Tên lửa bay nhờ gì?", "Vì sao hoàng hôn màu cam?", "Hà Nội có tuyết thì sao?", "Khí cầu bay nhờ gì?", "Ý tưởng từ đâu ra?", "Phố đêm ngày ấy", "Mưa rào từ đâu đến?", "Nắng 40 độ làm gì ta?"], "nhanh": 2},
+        {"loai": "the", "chu": "Xem là khó dừng", "icon": "mat", "luc": "@khó"}
+      ],
+      "chuyen": "zoom"
+    },
+    {
+      "loi": "Nhìn vậy, ai cũng nghĩ phải có cả một ê kíp.",
+      "canh": "van_phong",
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "minh", "x": -0.35, "z": 1.2, "lam": "go_may", "mat": "cuoi"},
+        {"id": "linh", "x": -1.75, "z": -0.6, "lam": "cam_bien", "mat": "vui", "chu": "CẢNH 3"},
+        {"id": "bep_truong", "x": 1.75, "z": -0.6, "lam": "phat_loa", "mat": "gian", "quay": -1},
+        {"id": "giao_su", "x": -1, "z": -2.2, "lam": "nghi", "mat": "nghi"},
+        {"id": "co_ut", "x": 1.1, "z": -2.2, "lam": "noi", "mat": "cuoi"},
+        {"id": "ship", "x": -2.1, "z": -2.6, "lam": "chi", "mat": "vui"},
+        {"id": "tho_hai", "x": 2.1, "z": -2.6, "lam": "xem_dt", "mat": "cuoi"}
+      ],
+      "do_vat": [
+        {"loai": "ban", "x": 0.45, "z": 1.1, "rong": 1.1, "co_lon": 0.9},
+        {"loai": "may_tinh", "x": 0.5, "z": 1, "y": 0.66, "xoay": -28, "co_lon": 0.8},
+        {"loai": "ghe", "x": -0.44, "z": 0.85}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Cả một ê-kíp?", "icon": "nhom", "luc": "@cả"}
+      ]
+    },
+    {
+      "loi": "Thật ra, chỉ cần một mình bạn, với một cái máy tính.",
+      "canh": "van_phong",
+      "may": ["trung",{"p": [0.1,1.55,5.2], "n": [0.15,0.95,0.9], "fov": 36}],
+      "nguoi": [
+        {"id": "minh", "x": -0.35, "z": 1.2, "lam": "go_may", "mat": [[0, "cuoi"], ["@bạn", "vui"]]},
+        {"id": "linh", "x": -1.75, "z": -0.6, "lam": "cam_bien", "mat": "vui", "chu": "CẢNH 3", "an": "@chỉ"},
+        {"id": "bep_truong", "x": 1.75, "z": -0.6, "lam": "phat_loa", "mat": "gian", "quay": -1, "an": "@chỉ+0.1"},
+        {"id": "giao_su", "x": -1, "z": -2.2, "lam": "nghi", "mat": "nghi", "an": "@chỉ+0.2"},
+        {"id": "co_ut", "x": 1.1, "z": -2.2, "lam": "noi", "mat": "cuoi", "an": "@chỉ+0.3"},
+        {"id": "ship", "x": -2.1, "z": -2.6, "lam": "chi", "mat": "vui", "an": "@chỉ+0.35"},
+        {"id": "tho_hai", "x": 2.1, "z": -2.6, "lam": "xem_dt", "mat": "cuoi", "an": "@chỉ+0.4"}
+      ],
+      "do_vat": [
+        {"loai": "ban", "x": 0.45, "z": 1.1, "rong": 1.1, "co_lon": 0.9},
+        {"loai": "may_tinh", "x": 0.5, "z": 1, "y": 0.66, "xoay": -28, "co_lon": 0.8, "chu": "Dựng cho mình một clip người que trong phố cổ", "luc": "@bạn"},
+        {"loai": "ghe", "x": -0.44, "z": 0.85}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Chỉ cần một mình bạn", "icon": "nguoi", "luc": "@chỉ", "het": "@với"},
+        {"loai": "the", "chu": "Với một cái máy tính", "icon": "code", "luc": "@với", "giu": true}
+      ]
+    },
+    {
+      "loi": "Nhân vật thì cực kỳ đơn giản: đầu tròn to, viền đen đậm, thân hạt đậu, tay chân que.",
+      "canh": "luoi",
+      "chuyen": "zoom",
+      "may": {"p": [0,1.25,4.9], "n": [0,0.62,0], "fov": 36},
+      "nguoi": [
+        {"id": "na", "x": 0, "z": 0, "lam": [[0, "vay_tay"], ["@đầu", "dung"]], "mat": [[0, "vui"], ["@đầu", "cuoi"]]}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Nhân vật cực kỳ đơn giản", "icon": "nguoi", "luc": "@cực"},
+        {"loai": "chu_thich", "muc": [{"chu": "Đầu tròn, to", "x": 60, "y": 560, "toi": [430,640], "luc": "@đầu"},{"chu": "Viền đen đậm", "x": 708, "y": 560, "toi": [664,690], "luc": "@viền"},{"chu": "Thân hạt đậu", "x": 60, "y": 850, "toi": [478,900], "luc": "@thân"},{"chu": "Tay chân que", "x": 708, "y": 960, "toi": [580,1080], "luc": "@tay"}]}
+      ]
+    },
+    {
+      "loi": "Muốn phân biệt ai với ai, chỉ cần đổi mũ, đổi áo.",
+      "canh": "luoi",
+      "may": {"p": [0,1.35,5.6], "n": [0,0.8,0], "fov": 36},
+      "nguoi": [
+        {"id": "minh", "x": 0, "z": 0, "lam": "dung", "mat": "cuoi", "an": "@đổi-0.05"},
+        {"id": "tho_hai", "x": 0, "z": 0, "lam": "dung", "mat": "vui", "hien": "@đổi", "an": "@đổi#2-0.05"},
+        {"id": "bac_ba", "x": 0, "z": 0, "lam": "dung", "mat": "vui", "hien": "@đổi#2"}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Phân biệt ai với ai", "icon": "nhom", "het": "@đổi"},
+        {"loai": "the", "chu": "Đổi mũ, đổi áo", "icon": "nhom", "luc": "@đổi", "giu": true}
+      ]
+    },
+    {
+      "loi": "Còn cảm xúc, nằm hết ở đôi mắt và cặp lông mày.",
+      "canh": "luoi",
+      "may": [
+        {"p": [0,1.35,4.6], "n": [0,0.85,0], "fov": 36},
+        {"p": [0,1,2.7], "n": [0,0.74,0], "fov": 36}
+      ],
+      "nguoi": [
+        {"id": "na", "x": 0, "z": 0, "lam": "dung", "mat": [[0, "cuoi"], ["@đôi", "gian"], ["@cặp", "buon"], ["@mày", "ngac"]]}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Cảm xúc ở đôi mắt", "icon": "mat", "luc": "@cảm", "het": "@cặp"},
+        {"loai": "the", "chu": "Và cặp lông mày", "icon": "mat", "luc": "@cặp", "giu": true}
+      ]
+    },
+    {
+      "loi": "Bí quyết là: nhân vật phẳng lì, nhưng không gian lại là 3D.",
+      "canh": "pho",
+      "may": "rong",
+      "nghi": 0.1,
+      "dung": [[0, "trong"], ["@không", "luoi"]],
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.5, "z": 0.1, "lam": "dung", "mat": "cuoi", "xoay_dep": "@phẳng-0.2"},
+        {"id": "na", "x": 0, "z": 1.1, "lam": "vay_tay", "mat": "vui", "xoay_dep": "@phẳng"},
+        {"id": "co_ut", "x": 1.45, "z": 0.1, "lam": "dung", "mat": "vui", "xoay_dep": "@phẳng+0.2"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Nhân vật phẳng lì", "icon": "nha", "luc": "@nhân", "het": "@không", "tien_do": [1,6]},
+        {"loai": "the", "chu": "Không gian 3D", "icon": "nha", "luc": "@không", "giu": true, "tien_do": [2,6]}
+      ]
+    },
+    {
+      "loi": "Có khối, có ánh sáng, có đổ bóng.",
+      "canh": "pho",
+      "may": "rong",
+      "dung": [[0, "luoi"], [0.05, "khoi"], ["@ánh", "mau"], ["@đổ", "sang"]],
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.5, "z": 0.1, "lam": "dung", "mat": "cuoi"},
+        {"id": "na", "x": 0, "z": 1.1, "lam": "vay_tay", "mat": "vui"},
+        {"id": "co_ut", "x": 1.45, "z": 0.1, "lam": "dung", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Có khối", "icon": "nha", "het": "@ánh", "giu": true, "tien_do": [3,6]},
+        {"loai": "the", "chu": "Có ánh sáng", "icon": "nha", "luc": "@ánh", "het": "@đổ", "giu": true, "tien_do": [4,6]},
+        {"loai": "the", "chu": "Có đổ bóng", "icon": "nha", "luc": "@đổ", "giu": true, "tien_do": [5,6]}
+      ]
+    },
+    {
+      "loi": "Nhân vật càng đơn giản, bối cảnh càng xịn, thì video càng cuốn.",
+      "canh": "pho",
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.5, "z": 0.1, "lam": "noi", "mat": "vui"},
+        {"id": "na", "x": 0, "z": 1.1, "lam": [[0, "dung"], ["@cuốn", "nhay"]], "mat": "vui"},
+        {"id": "co_ut", "x": 1.45, "z": 0.1, "lam": "noi", "mat": "cuoi", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Nhân vật đơn giản", "icon": "nha", "het": "@bối", "giu": true, "tien_do": [5,6]},
+        {"loai": "the", "chu": "Bối cảnh càng xịn", "icon": "nha", "luc": "@bối", "het": "@thì", "giu": true, "tien_do": [5,6]},
+        {"loai": "the", "chu": "Video càng cuốn", "icon": "nha", "luc": "@thì", "giu": true, "tien_do": [6,6]}
+      ]
+    },
+    {
+      "loi": "Kiểu này người lớn thích, mà trẻ em cũng xem được.",
+      "chuyen": "mo",
+      "ui": [
+        {"loai": "bo_suu_tap", "anh": ["kho-anh/01.jpg", "kho-anh/02.jpg", "kho-anh/03.jpg", "kho-anh/04.jpg", "kho-anh/05.jpg", "kho-anh/06.jpg", "kho-anh/07.jpg", "kho-anh/08.jpg", "kho-anh/09.jpg", "kho-anh/10.jpg", "kho-anh/11.jpg", "kho-anh/12.jpg"], "ti_le": 1.78, "nen": "#04081a", "toi": 0.1},
+        {"loai": "the_nguoi", "y": 610, "muc": [{"id": "minh", "chu": "Người lớn", "mat": "vui", "lam": "xem_dt", "luc": "@lớn"},{"id": "na", "chu": "Trẻ em", "mat": "vui", "lam": "reo", "luc": "@trẻ"}]},
+        {"loai": "the", "chu": "Ai cũng xem được", "icon": "cau", "luc": "@cũng"}
+      ]
+    },
+    {
+      "loi": "Nội dung thì vô tận: khoa học, chuyện làng quê, hay đời sống phố thị.",
+      "ui": [
+        {"loai": "ba_khung", "muc": [{"anh": "kho-anh/08.jpg", "chu": "Khoa học", "luc": "@khoa"},{"anh": "kho-anh/02.jpg", "chu": "Làng quê", "luc": "@làng"},{"anh": "kho-anh/01.jpg", "chu": "Đời sống", "luc": "@đời"}]},
+        {"loai": "the", "chu": "Nội dung vô tận", "icon": "den", "luc": "@vô"}
+      ]
+    },
+    {
+      "loi": "Ví dụ một câu hỏi rất khô: trời nóng thì đường ray sao phải chừa khe hở?",
+      "canh": "van_phong",
+      "chuyen": "zoom",
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "giao_su", "x": -0.95, "z": 0.9, "lam": "noi", "mat": "cuoi", "noi": true},
+        {"id": "na", "x": 0.95, "z": 1.1, "lam": "nghi", "mat": "nghi", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "bien", "x": 0, "z": -2, "y": 3.3, "chu": "VÌ SAO RAY\nCÓ KHE HỞ?", "rong": 2.7, "cao": 1.3, "luc": "@trời"}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Chỉ là một câu hỏi khô", "icon": "hoi", "luc": "@câu"}
+      ]
+    },
+    {
+      "loi": "Cho nhân vật cãi nhau, chạy đua, thế là người ta xem tới giây cuối.",
+      "canh": "lang",
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "tho_hai", "x": -1, "z": 0.8, "lam": [[0, "gian"], ["@chạy", "chay"]], "mat": [[0, "gian"], ["@chạy", "so"]], "toi": {"x": 1.5, "luc": "@chạy", "trong": 2.6}},
+        {"id": "bao_ve", "x": 0.9, "z": 0.5, "lam": [[0, "gian"], ["@chạy", "chay"]], "mat": "gian", "quay": -1, "toi": {"x": 2.3, "luc": "@chạy", "trong": 2.6}}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Thêm mâu thuẫn", "icon": "bao", "luc": "@cãi", "het": "@chạy", "tien_do": [1,3]},
+        {"loai": "the", "chu": "Thêm hành động", "icon": "bao", "luc": "@chạy", "het": "@thế", "giu": true, "tien_do": [2,3]},
+        {"loai": "the", "chu": "Xem tới giây cuối", "icon": "tich", "luc": "@thế", "giu": true, "tien_do": [3,3]}
+      ]
+    },
+    {
+      "loi": "Cách làm chỉ có bốn bước.",
+      "chuyen": "mo",
+      "nghi": 0.3,
+      "ui": [
+        {"loai": "luoi_the", "y": 286, "muc": [{"chu": "Kịch bản", "icon": "but", "luc": 0.1},{"chu": "Nhân vật", "icon": "nguoi", "luc": 0.4},{"chu": "Cảnh 3D", "icon": "nha", "luc": 0.7},{"chu": "Âm thanh", "icon": "am", "luc": 1}]},
+        {"loai": "the", "chu": "Chỉ có 4 bước", "icon": "tich", "luc": "@bốn", "y": 1262}
+      ]
+    },
+    {
+      "loi": "Bước một, viết kịch bản, rồi tự thu âm hoặc nhờ máy đọc.",
+      "ui": [
+        {"loai": "buoc", "so": 1, "chu": "Kịch bản và giọng đọc"},
+        {"loai": "kich_ban", "luc": "@viết", "chu": "Nếu sáng mai thức dậy,\nhiệu ứng nhà kính biến mất,\nthì cả con phố này\nsẽ đông cứng.", "nhip": 44},
+        {"loai": "song_am", "luc": "@rồi", "trong": 2.2, "chon": 1, "chon_luc": 1.1}
+      ]
+    },
+    {
+      "loi": "Bộ này có sẵn hai mươi lăm giọng tiếng Việt, chọn giọng nào hợp chuyện là được.",
+      "ui": [
+        {"loai": "buoc", "so": 1, "chu": "Kịch bản và giọng đọc", "giu": true},
+        {"loai": "chon", "tieu_de": "Chọn giọng đọc", "muc": ["Thiện Minh", "Ngọc Huyền", "Quang Sơn"], "chon": 0, "chon_luc": 1.9, "nhan": "Kể chuyện", "tep": ["kich-ban.json"]},
+        {"loai": "the", "chu": "25 giọng tiếng Việt", "icon": "am", "luc": "@hai"}
+      ]
+    },
+    {
+      "loi": "Bước hai, tạo nhân vật. Đầu, mắt, tay, chân phải tách riêng, thì mới cử động được.",
+      "ui": [
+        {"loai": "buoc", "so": 2, "chu": "Tạo nhân vật"},
+        {"loai": "nhan_vat", "id": "linh", "luc": "@tạo", "tach": "@đầu-1.3", "song": "@cử-1.2", "nhan": [{"chu": "Đầu", "x": 600, "y": 90, "luc": 0.9},{"chu": "Tay", "x": 640, "y": 400, "luc": 1.35},{"chu": "Chân", "x": 580, "y": 610, "luc": 1.7}]},
+        {"loai": "the", "chu": "Tách riêng từng bộ phận", "icon": "nguoi", "luc": "@tách", "het": "@cử"},
+        {"loai": "the", "chu": "Để cử động được", "icon": "nguoi", "luc": "@cử", "giu": true}
+      ]
+    },
+    {
+      "loi": "Đừng bê nhân vật của người ta về dùng, ",
+      "ui": [
+        {"loai": "anh", "anh": "kho-anh/04.jpg", "do": true, "h": 930},
+        {"loai": "the", "chu": "Đừng bê của người ta", "icon": "bao", "luc": "@bê", "do": true}
+      ]
+    },
+    {
+      "loi": "hãy làm một dàn nhân vật của riêng bạn.",
+      "canh": "luoi",
+      "may": [
+        {"p": [0,2.1,12.6], "n": [0,1.05,0], "fov": 34},
+        {"p": [0,2.3,14], "n": [0,1.1,0], "fov": 34}
+      ],
+      "nguoi": [
+        {"id": "na", "x": -0.4, "z": 1.6, "lam": "dung", "mat": "vui", "hien": 0.09},
+        {"id": "ba_tu", "x": 0.45, "z": 1.6, "lam": "dung", "mat": "cuoi", "hien": 0.18},
+        {"id": "co_ut", "x": 1.3, "z": 1.6, "lam": "vay_tay", "mat": "vui", "hien": 0.27},
+        {"id": "minh", "x": -1.7, "z": 0, "lam": "dung", "mat": "cuoi", "hien": 0.36},
+        {"id": "linh", "x": -0.85, "z": 0, "lam": "dung", "mat": "vui", "hien": 0.45},
+        {"id": "bac_ba", "x": 0, "z": 0, "lam": "vay_tay", "mat": "cuoi", "hien": 0.54},
+        {"id": "ship", "x": 0.85, "z": 0, "lam": "dung", "mat": "vui", "hien": 0.63},
+        {"id": "bao_ve", "x": 1.7, "z": 0, "lam": "dung", "mat": "cuoi", "hien": 0.72},
+        {"id": "tho_hai", "x": -1.35, "z": -1.6, "lam": "vay_tay", "mat": "vui", "hien": 0.81},
+        {"id": "bep_truong", "x": 0, "z": -1.6, "lam": "dung", "mat": "cuoi", "hien": 0.9},
+        {"id": "giao_su", "x": 1.35, "z": -1.6, "lam": "dung", "mat": "vui", "hien": 0.99}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Dàn nhân vật của riêng bạn", "icon": "nhom", "luc": "@dàn"}
+      ]
+    },
+    {
+      "loi": "Bước ba, dựng cảnh 3D. Phần này chỉ cần nhờ AI viết kịch bản cảnh cho bạn.",
+      "chuyen": "mo",
+      "ui": [
+        {"loai": "buoc", "so": 3, "chu": "Dựng cảnh 3D"},
+        {"loai": "code", "luc": "@dựng", "ten": "kich-ban.json", "co": 32, "nhip": 62, "dong": ["{", "  \"canh\":  \"phong_ngu\", ", "  \"troi\":  \"phong\", ", "  \"nguoi\":  [", "    { \"id\":  \"na\", \"lam\":  \"om\" }], ", "  \"do_vat\":  [", "    { \"loai\":  \"trai_dat\" }, ", "    { \"loai\":  \"chan\", \"roi\":  1 }]", "}"]},
+        {"loai": "the", "chu": "Nhờ AI viết kịch bản cảnh", "icon": "code", "luc": "@nhờ"}
+      ]
+    },
+    {
+      "loi": "Bạn nói rõ năm thứ: ai, làm gì, ở đâu, ánh sáng, và máy quay.",
+      "canh": "phong_ngu",
+      "khung": {"x": 82, "y": 286, "w": 916, "h": 590, "r": 36},
+      "may": {"p": [0,2,7.6], "n": [0,1.42,0], "fov": 32},
+      "dung": [[0, "trong"], ["@đâu", "luoi"], ["@ánh", "sang"]],
+      "nguoi": [
+        {"id": "na", "x": -1.4, "z": 1, "lam": "om", "mat": "vui", "hien": "@ai"},
+        {"id": "ship", "x": 1.45, "z": 0.8, "lam": [[0, "dung"], ["@làm", "om"]], "mat": "cuoi", "quay": -1, "hien": "@ai+0.1"}
+      ],
+      "do_vat": [
+        {"loai": "trai_dat", "x": 0, "z": -1.15, "y": 1.42, "mat": "vui"},
+        {"loai": "chan", "x": 0, "z": -0.9, "roi": "@ánh+0.8"}
+      ],
+      "nghi": 0.9,
+      "ui": [
+        {"loai": "bang", "y": 902, "hang": [["Ai", "Bé Na và anh Ship", "@ai"], ["Làm gì", "Đắp chăn cho Trái Đất", "@làm"], ["Ở đâu", "Phòng ngủ buổi tối", "@đâu"], ["Ánh sáng", "Đèn vàng từ bên phải", "@ánh"], ["Máy quay", "Nhìn thẳng, tiến chậm", "@máy"]]}
+      ]
+    },
+    {
+      "loi": "Máy sẽ phác khung, dựng khối, tô màu, rồi thêm ánh sáng.",
+      "canh": "lang",
+      "nghi": 0.5,
+      "dung": [[0, "trong"], ["@phác", "luoi"], ["@dựng", "khoi"], ["@tô", "mau"], ["@thêm", "sang"]],
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.2, "z": 0.5, "lam": "cuoc", "mat": "cuoi"},
+        {"id": "na", "x": 0.8, "z": 1.1, "lam": "vay_tay", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "trau", "x": 1.5, "z": -2.6, "xoay": 180, "co_lon": 0.95}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "1. Phác khung", "icon": "nha", "luc": "@phác", "het": "@dựng", "tien_do": [1,4]},
+        {"loai": "the", "chu": "2. Dựng khối", "icon": "nha", "luc": "@dựng", "het": "@tô", "giu": true, "tien_do": [2,4]},
+        {"loai": "the", "chu": "3. Tô màu", "icon": "nha", "luc": "@tô", "het": "@thêm", "giu": true, "tien_do": [3,4]},
+        {"loai": "the", "chu": "4. Thêm ánh sáng", "icon": "nha", "luc": "@thêm", "giu": true, "tien_do": [4,4]}
+      ]
+    },
+    {
+      "loi": "Mẹo quan trọng: nắng phải có hướng rõ ràng, và bóng phải chạm đất.",
+      "canh": "pho",
+      "chuyen": "mo",
+      "may": ["trung", "gan"],
+      "nguoi": [
+        {"id": "linh", "x": -0.75, "z": 0.6, "lam": "noi", "mat": "vui", "noi": true},
+        {"id": "na", "x": 0.75, "z": 1, "lam": "dung", "mat": "cuoi"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Nắng có hướng rõ ràng", "icon": "nang", "luc": "@nắng", "het": "@bóng"},
+        {"loai": "the", "chu": "Bóng chạm đất", "icon": "nang", "luc": "@bóng", "giu": true}
+      ]
+    },
+    {
+      "loi": "Thiếu bóng là nhân vật trông như miếng dán ngay.",
+      "canh": "pho",
+      "may": "gan",
+      "dung": [[0, "khong_bong"]],
+      "nguoi": [
+        {"id": "linh", "x": -0.75, "z": 0.6, "lam": "nhun_vai", "mat": "buon"},
+        {"id": "na", "x": 0.75, "z": 1, "lam": "dung", "mat": "ngac"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Thiếu bóng", "icon": "bao", "do": true, "het": "@miếng"},
+        {"loai": "the", "chu": "Nhìn như miếng dán", "icon": "bao", "do": true, "giu": true, "luc": "@miếng"}
+      ]
+    },
+    {
+      "loi": "Bước bốn, ghép nhạc nền, thêm tiếng động, và phụ đề chạy theo từng từ.",
+      "canh": "pho",
+      "chuyen": "mo",
+      "troi": "tuyet",
+      "khung": {"x": 82, "y": 456, "w": 916, "h": 412, "r": 36},
+      "may": {"p": [0,1.7,7.2], "n": [0,1.25,0], "fov": 27},
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.5, "z": 0.1, "lam": "lanh", "mat": "so"},
+        {"id": "na", "x": 0, "z": 1.1, "lam": "lanh", "mat": "so"},
+        {"id": "co_ut", "x": 1.45, "z": 0.1, "lam": "lanh", "mat": "so"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72},
+        {"loai": "tuyet_roi", "x": 0, "z": 0}
+      ],
+      "ui": [
+        {"loai": "buoc", "so": 4, "chu": "Ghép âm thanh"},
+        {"loai": "dong_thoi_gian", "anh": ["kho-anh/01.jpg", "kho-anh/02.jpg", "kho-anh/08.jpg", "kho-anh/03.jpg", "kho-anh/04.jpg", "kho-anh/07.jpg"], "luc_hang": [0, "@nhạc", "@tiếng", "@phụ"], "chu": ["Nếu sáng", "mai thức", "dậy, hiệu", "ứng nhà"]}
+      ]
+    },
+    {
+      "loi": "Và đây là thành phẩm.",
+      "chuyen": "zoom",
+      "nghi": 0.35,
+      "canh": "pho",
+      "khung": {"x": 270, "y": 286, "w": 540, "h": 960, "r": 40},
+      "may": "rong",
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.5, "z": 0.1, "lam": "noi", "mat": "vui"},
+        {"id": "na", "x": 0, "z": 1.1, "lam": "vay_tay", "mat": "vui"},
+        {"id": "co_ut", "x": 1.4, "z": 0.1, "lam": "dung", "mat": "cuoi"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72}
+      ],
+      "ui": [
+        {"loai": "the", "chu": "Video thành phẩm", "icon": "phim", "luc": "@thành"}
+      ]
+    },
+    {
+      "loi": "Nếu sáng mai thức dậy, hiệu ứng nhà kính bỗng dưng biến mất, ",
+      "canh": "pho",
+      "troi": [[0, "sang"], ["@biến-0.2", "tuyet"]],
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.5, "z": 0.1, "lam": [[0, "noi"], ["@biến", "lanh"]], "mat": [[0, "vui"], ["@biến", "so"]]},
+        {"id": "na", "x": 0, "z": 1.1, "lam": [[0, "vay_tay"], ["@biến", "lanh"]], "mat": [[0, "vui"], ["@biến", "so"]]},
+        {"id": "co_ut", "x": 1.4, "z": 0.1, "lam": [[0, "dung"], ["@biến+0.1", "lanh"]], "mat": [[0, "cuoi"], ["@biến+0.1", "ngac"]]}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72},
+        {"loai": "tuyet_roi", "x": 0, "z": 0, "hien": "@biến-0.1"}
+      ],
+      "tieng": [
+        {"am": "gio", "luc": "@biến-0.3", "to": 0.7, "dai": 3}
+      ],
+      "phu_de": true,
+      "chuyen": "zoom"
+    },
+    {
+      "loi": "thì cả con phố này sẽ đông cứng.",
+      "canh": "pho",
+      "troi": "tuyet",
+      "may": ["trung", "gan"],
+      "rung": 0.1,
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.25, "z": 0.1, "lam": "lanh", "mat": "so"},
+        {"id": "na", "x": 0, "z": 1.1, "lam": "so", "mat": "so"},
+        {"id": "co_ut", "x": 1.2, "z": 0.1, "lam": "lanh", "mat": "so"}
+      ],
+      "do_vat": [
+        {"loai": "xe_banh_mi", "x": -1.75, "z": -1.6, "xoay": 10},
+        {"loai": "xe_may", "x": 1.85, "z": -1.6, "xoay": 72},
+        {"loai": "tuyet_roi", "x": 0, "z": 0},
+        {"loai": "bang_gia", "x": 0, "z": 1.1, "luc": "@đông", "rong": 0.95, "cao": 1.45}
+      ],
+      "tieng": [
+        {"am": "ngan", "luc": "@đông", "to": 1.1}
+      ],
+      "phu_de": true
+    },
+    {
+      "loi": "Mỗi ngày, Mặt Trời gửi nắng xuống, sưởi ấm mặt đất.",
+      "canh": "lang",
+      "chuyen": "mo",
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.2, "z": 0.4, "lam": "cuoc", "mat": "cuoi"},
+        {"id": "na", "x": 0.75, "z": 1.2, "lam": "chi_len", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "trau", "x": 1.5, "z": -2.6, "xoay": 180, "co_lon": 0.95},
+        {"loai": "mat_troi", "x": -0.9, "z": -12, "y": 7.6, "r": 1.1, "mat": "vui"},
+        {"loai": "tia_nang", "x": 0, "z": 0, "hien": "@gửi", "so": 34}
+      ],
+      "tieng": [
+        {"am": "chim", "to": 0.3, "ca_canh": true},
+        {"am": "cuoc", "luc": 0.7, "to": 0.3}
+      ],
+      "phu_de": true
+    },
+    {
+      "loi": "Đất nóng lên, rồi toả nhiệt ngược ra không gian.",
+      "canh": "lang",
+      "troi": "nong",
+      "may": ["trung", "rong"],
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.1, "z": 0.4, "lam": "nong", "mat": "met"},
+        {"id": "na", "x": 0.75, "z": 1.2, "lam": "nong", "mat": "met"}
+      ],
+      "do_vat": [
+        {"loai": "trau", "x": 1.5, "z": -2.6, "xoay": 180, "co_lon": 0.95},
+        {"loai": "mat_troi", "x": -0.9, "z": -12, "y": 7.6, "r": 1.1},
+        {"loai": "hoi_nong", "x": 0, "z": 0.5, "hien": "@toả", "so": 10}
+      ],
+      "phu_de": true
+    },
+    {
+      "loi": "May là trên cao có {CO₂|xê ô hai}, mê tan và hơi nước giữ bớt nhiệt lại.",
+      "canh": "bau_troi",
+      "chuyen": "mo",
+      "nguoi": [
+        {"id": "linh", "x": 1.15, "z": 0, "lam": "chi", "mat": "vui", "y": 5.05, "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "khinh_khi_cau", "x": 1.15, "z": -0.15, "y": 4.7, "co_lon": 1.02},
+        {"loai": "phan_tu", "x": -1.1, "z": 0.5, "y": 8.6, "khi": "CO2", "nhan": true, "hien": "@CO₂", "co_lon": 1.15, "mat": "vui"},
+        {"loai": "phan_tu", "x": -0.75, "z": 0.8, "y": 7.2, "khi": "CH4", "nhan": true, "hien": "@mê", "mat": "vui"},
+        {"loai": "phan_tu", "x": -1.45, "z": 0.8, "y": 5.9, "khi": "H2O", "nhan": true, "hien": "@hơi", "mat": "vui"},
+        {"loai": "phan_tu", "x": -0.2, "z": -3, "y": 9.6, "khi": "CO2", "co_lon": 0.8},
+        {"loai": "phan_tu", "x": 0.1, "z": -3, "y": 6.2, "khi": "H2O", "co_lon": 0.8},
+        {"loai": "hoi_nong", "x": -0.8, "z": -1, "y": 3.6, "so": 6, "co": 0.8}
+      ],
+      "phu_de": true
+    },
+    {
+      "loi": "Chúng giống như một chiếc chăn, đắp cho Trái Đất ngủ ngon.",
+      "canh": "phong_ngu",
+      "chuyen": "zoom",
+      "nguoi": [
+        {"id": "na", "x": -1.4, "z": 1, "lam": "om", "mat": "vui"},
+        {"id": "ship", "x": 1.5, "z": 0.8, "lam": "om", "mat": "cuoi", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "trai_dat", "x": 0, "z": -1.15, "y": 1.42, "mat": ["vui", "ngu"], "doi": "@đắp"},
+        {"loai": "chan", "x": 0, "z": -0.9, "roi": "@chăn-0.3"}
+      ],
+      "tieng": [
+        {"am": "vut_nhe", "luc": "@chăn-0.3", "to": 0.8}
+      ],
+      "phu_de": true
+    },
+    {
+      "loi": "Bỏ chăn ra, nhiệt độ trung bình chỉ còn khoảng {-18°C|âm mười tám độ}.",
+      "canh": "phong_ngu",
+      "may": ["rong",{"p": [-0.7,2.1,8.6], "n": [0.3,1.5,-0.8], "fov": 36}],
+      "nguoi": [
+        {"id": "na", "x": -1.4, "z": 1, "lam": "so", "mat": "so"},
+        {"id": "ship", "x": 1.45, "z": 0.8, "lam": "lanh", "mat": "ngac", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "trai_dat", "x": 0, "z": -1.15, "y": 1.42, "mat": ["ngu", "lanh"], "doi": "@ra"},
+        {"loai": "chan", "x": 0, "z": -0.9, "bay": "@bỏ+0.1"},
+        {"loai": "nhiet_ke", "x": 1.5, "z": -1.9, "muc": [0.6,0.06], "luc": "@nhiệt", "trong": 1.1, "y": 0.1, "co_lon": 1.05},
+        {"loai": "bien", "x": 0.1, "z": 0.1, "y": 2.95, "chu": "-18°C", "nen": "#dff1ff", "mau": "#2468c8", "luc": "@-18°c", "rong": 1.3, "cao": 0.5}
+      ],
+      "tieng": [
+        {"am": "vut", "luc": "@bỏ+0.1", "to": 0.8}
+      ],
+      "phu_de": true
+    },
+    {
+      "loi": "Nhưng khi ta đốt quá nhiều than, dầu và khí, ",
+      "canh": "nha_may",
+      "chuyen": "mo",
+      "nguoi": [
+        {"id": "tho_hai", "x": -1.35, "z": 0.9, "lam": "xuc", "mat": "cuoi"},
+        {"id": "ship", "x": 1, "z": 0.2, "lam": "dung", "mat": "cuoi"},
+        {"id": "na", "x": 1.75, "z": 1.2, "lam": "so", "mat": "so"}
+      ],
+      "do_vat": [
+        {"loai": "dong_than", "x": -0.1, "z": 0.9},
+        {"loai": "o_to", "x": 0.4, "z": -1.7, "co_lon": 1.1},
+        {"loai": "cot_xang", "x": 1.95, "z": -0.9},
+        {"loai": "khoi", "x": -0.5, "z": -1.7, "y": 0.3, "co_lon": 0.55, "gio": -1}
+      ],
+      "tieng": [
+        {"am": "cuoc", "luc": 0.5, "to": 0.6},
+        {"am": "cuoc", "luc": 1.9, "to": 0.5}
+      ],
+      "phu_de": true
+    },
+    {
+      "loi": "chiếc chăn cứ dày thêm, từng lớp, từng lớp một, ",
+      "canh": "phong_ngu",
+      "troi": "phong",
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "tho_hai", "x": -1.3, "z": 0.9, "lam": "om", "mat": "vui"},
+        {"id": "na", "x": 1.2, "z": 1.2, "lam": "so", "mat": "ngac", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "trai_dat", "x": 0, "z": -1.15, "y": 1.42, "mat": ["ngu", "buon"], "doi": "@thêm"},
+        {"loai": "chan", "x": 0, "z": -0.9, "lop": 5, "roi": 0, "cach": 0.55},
+        {"loai": "nhiet_ke", "x": 1.55, "z": -1.9, "muc": [0.5,0.85], "y": 0.1}
+      ],
+      "tieng": [
+        {"am": "uych", "luc": 0.35, "to": 0.5},
+        {"am": "uych", "luc": 0.9, "to": 0.55},
+        {"am": "uych", "luc": 1.45, "to": 0.6},
+        {"am": "uych", "luc": 2, "to": 0.7}
+      ],
+      "phu_de": true
+    },
+    {
+      "loi": "và Trái Đất bắt đầu toát mồ hôi.",
+      "canh": "phong_ngu",
+      "troi": "nong",
+      "may": ["trung",{"p": [0,2.1,7.6], "n": [0,1.4,0], "fov": 36}],
+      "nghi": 0.7,
+      "nguoi": [
+        {"id": "tho_hai", "x": -1.2, "z": 0.9, "lam": "nong", "mat": "met"},
+        {"id": "na", "x": 1.1, "z": 1.2, "lam": "nong", "mat": "met", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "trai_dat", "x": 0, "z": -1.15, "y": 1.42, "mat": "nong"},
+        {"loai": "chan", "x": 0, "z": -0.9, "lop": 5},
+        {"loai": "nhiet_ke", "x": 1.55, "z": -1.9, "muc": [0.85,1], "y": 0.1},
+        {"loai": "khoi", "x": 0, "z": -1, "y": 2.2, "co_lon": 0.4, "mau": "#ffffff", "so": 9, "gio": 0.4}
+      ],
+      "tieng": [
+        {"am": "bao_dong", "luc": 0.9, "to": 0.22, "dai": 1.2}
+      ],
+      "phu_de": true
+    },
+    {
+      "loi": "Toàn bộ quy trình này đã được gói thành một bộ dựng clip.",
+      "chuyen": "mo",
+      "ui": [
+        {"loai": "danh_sach", "chu": "Bộ dựng clip", "phu": "Người que trong thế giới 3D", "muc": [{"chu": "Kịch bản, giọng đọc", "icon": "but", "luc": 0.3},{"chu": "12 nhân vật sẵn", "icon": "nhom", "luc": 0.8},{"chu": "9 bối cảnh 3D", "icon": "nha", "luc": 1.3},{"chu": "Nhạc và phụ đề", "icon": "am", "luc": 1.8}]},
+        {"loai": "the", "chu": "Gói trọn quy trình", "icon": "tich", "luc": "@gói"}
+      ]
+    },
+    {
+      "loi": "Đổi chủ đề, giữ khuôn, là bạn có ngay một clip mới.",
+      "nghi": 0.9,
+      "ui": [
+        {"loai": "bo_suu_tap", "anh": ["kho-anh/01.jpg", "kho-anh/02.jpg", "kho-anh/03.jpg", "kho-anh/04.jpg", "kho-anh/05.jpg", "kho-anh/06.jpg", "kho-anh/07.jpg", "kho-anh/08.jpg", "kho-anh/09.jpg", "kho-anh/10.jpg", "kho-anh/11.jpg", "kho-anh/12.jpg"], "nhan": ["Đi xe lên vỉa hè thì sao?", "Vì sao phải cuốc đất?", "Trái Đất cũng cần chăn", "Than đi đâu sau khi cháy?", "Tên lửa bay nhờ gì?", "Vì sao hoàng hôn màu cam?", "Hà Nội có tuyết thì sao?", "Khí cầu bay nhờ gì?", "Ý tưởng từ đâu ra?", "Phố đêm ngày ấy", "Mưa rào từ đâu đến?", "Nắng 40 độ làm gì ta?"], "nhanh": 1.6},
+        {"loai": "the", "chu": "Đổi chủ đề, có clip mới", "icon": "tich", "luc": "@đổi"}
+      ],
+      "tieng": [
+        {"am": "tada", "luc": "@mới", "to": 0.6}
+      ]
+    }
+  ]
+}

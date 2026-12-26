@@ -1,0 +1,43 @@
+{
+  "name": "nguoi-que-3d",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Bộ dựng clip dọc người que phẳng trong thế giới 3D: viết kịch bản JSON, tự đọc giọng Việt, dựng cảnh, ghép âm thanh, xuất MP4.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "cai-dat": "node scripts/cai-dat.mjs",
+    "kiem-tra": "node scripts/kiem-tra.mjs",
+    "tap-moi": "node scripts/tap-moi.mjs",
+    "lam": "node scripts/lam.mjs",
+    "giong": "node scripts/giong.mjs",
+    "am-thanh": "node scripts/am-thanh.mjs",
+    "xem-anh": "node scripts/xem-anh.mjs",
+    "xuat": "node scripts/xuat.mjs",
+    "do-kiem": "node scripts/do-kiem.mjs",
+    "danh-muc": "node scripts/danh-muc.mjs && node scripts/bang-nhan-vat.mjs",
+    "studio": "remotion studio src/index.ts --public-dir=public",
+    "typecheck": "tsc --noEmit",
+    "kho-anh": "node scripts/giong.mjs anh-mau && node scripts/kho-anh.mjs",
+    "them-am": "node scripts/them-am.mjs"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "5.2.8",
+    "@remotion/bundler": "4.0.538",
+    "@remotion/cli": "4.0.538",
+    "@remotion/renderer": "4.0.538",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.538",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "@types/three": "0.180.0",
+    "typescript": "7.0.2"
+  }
+}

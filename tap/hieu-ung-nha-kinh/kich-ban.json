@@ -1,0 +1,260 @@
+{
+  "slug": "hieu-ung-nha-kinh",
+  "ten": "Hiệu ứng nhà kính là gì?",
+  "kieu": "ke_chuyen",
+  "phu_de": true,
+  "giong": {"ten": "Thiện Minh", "toc_do": 1.1, "nghi": 0.12},
+  "nhac": {"file": "to_mo", "am_luong": 0.15},
+  "canh_quay": [
+    {
+      "loi": "Ngoài trời mát rượi, mà bước vào nhà kính trồng rau, là nóng hầm hập.",
+      "canh": "lang",
+      "troi": [[0, "sang"], ["@nóng-0.3", "nong"]],
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "bac_ba", "x": -0.55, "z": 0.45, "lam": [[0, "noi"], ["@nóng", "nong"]], "mat": [[0, "vui"], ["@nóng", "met"]]},
+        {"id": "na", "x": 2.3, "z": 0.9, "quay": -1, "lam": [[0, "di"], ["@là", "nong"]], "mat": [[0, "vui"], ["@nóng", "ngac"]], "toi": {"x": 0.55, "luc": 0.2, "trong": 2.4}}
+      ],
+      "do_vat": [
+        {"loai": "nha_kinh", "x": 0, "z": -0.5},
+        {"loai": "mat_troi", "x": -1.3, "z": -12, "y": 7.8, "r": 1, "mat": "vui"}
+      ],
+      "tieng": [
+        {"am": "chim", "to": 0.3, "ca_canh": true},
+        {"am": "buoc", "luc": 0.6, "to": 0.4},
+        {"am": "buoc", "luc": 1.2, "to": 0.4}
+      ]
+    },
+    {
+      "loi": "Trái Đất cũng có một lớp giữ nhiệt như thế, khổng lồ và vô hình.",
+      "canh": "vu_tru",
+      "chuyen": "zoom",
+      "nguoi": [
+        {"id": "giao_su", "x": 1.2, "z": 1, "y": -2.1, "lam": "chi_len", "mat": "vui", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "trai_dat", "x": -0.25, "z": 0, "y": 0.75, "r": 1.05, "mat": "vui"},
+        {"loai": "khi_quyen", "x": -0.25, "z": 0, "y": 0.75, "r": 1.05, "lop": [0, 1], "luc": "@lớp"}
+      ],
+      "tieng": [
+        {"am": "bong_bong", "luc": "@lớp", "to": 0.6}
+      ]
+    },
+    {
+      "loi": "Ban ngày, nắng xuyên qua bầu khí quyển, rọi xuống, làm mặt đất ấm lên.",
+      "canh": "lang",
+      "chuyen": "mo",
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.15, "z": 0.4, "lam": "cuoc", "mat": "cuoi"},
+        {"id": "co_ut", "x": 0.85, "z": 0.9, "lam": "chi_len", "mat": "vui"}
+      ],
+      "do_vat": [
+        {"loai": "trau", "x": 1.5, "z": -2.8, "xoay": 180, "co_lon": 0.95},
+        {"loai": "mat_troi", "x": -0.9, "z": -12, "y": 7.6, "r": 1.1, "mat": "vui"},
+        {"loai": "tia_nang", "x": 0, "z": 0, "hien": "@xuyên", "so": 34}
+      ],
+      "tieng": [
+        {"am": "cuoc", "luc": 0.7, "to": 0.3},
+        {"am": "chim", "to": 0.25, "ca_canh": true}
+      ]
+    },
+    {
+      "loi": "Đất ấm rồi, lại toả nhiệt ngược lên trời, bằng tia hồng ngoại, mắt ta không thấy được.",
+      "canh": "lang",
+      "troi": "nong",
+      "may": ["trung", "rong"],
+      "nguoi": [
+        {"id": "bac_ba", "x": -1.1, "z": 0.4, "lam": "nong", "mat": "met"},
+        {"id": "co_ut", "x": 0.95, "z": 0.9, "lam": [[0, "nong"], ["@mắt", "nhun_vai"]], "mat": [[0, "met"], ["@mắt", "ngac"]], "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "trau", "x": 1.5, "z": -2.8, "xoay": 180, "co_lon": 0.95},
+        {"loai": "tia_mau", "tu": [-1.9, 0.1, -0.6], "den": [-1.75, 4.6, -0.6], "mau": "#ff4a2a", "bo": 0.6, "bien": 0.1, "day": 0.045, "mui": true, "luc": "@toả", "trong": 0.9},
+        {"loai": "tia_mau", "tu": [-0.15, 0.1, -0.8], "den": [-0.05, 5, -0.8], "mau": "#ff4a2a", "bo": 0.6, "bien": 0.1, "day": 0.045, "mui": true, "luc": "@toả+0.2", "trong": 0.9},
+        {"loai": "tia_mau", "tu": [1.75, 0.1, -0.6], "den": [1.7, 4.5, -0.6], "mau": "#ff4a2a", "bo": 0.6, "bien": 0.1, "day": 0.045, "mui": true, "luc": "@toả+0.4", "trong": 0.9}
+      ],
+      "tieng": [
+        {"am": "vut_nhe", "luc": "@toả", "to": 0.7}
+      ]
+    },
+    {
+      "loi": "Trên đường bay ra, tia nhiệt đụng phải hơi nước, {CO₂|xê ô hai} và mê tan.",
+      "canh": "bau_troi",
+      "chuyen": "mo",
+      "nguoi": [
+        {"id": "linh", "x": 1.15, "z": 0, "y": 5.05, "lam": "chi", "mat": "ngac", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "khinh_khi_cau", "x": 1.15, "z": -0.15, "y": 4.7, "co_lon": 1.02},
+        {"loai": "phan_tu", "x": -1.35, "z": 0.8, "y": 7.1, "khi": "H2O", "nhan": true, "hien": "@hơi", "mat": "vui"},
+        {"loai": "phan_tu", "x": -0.95, "z": 0.6, "y": 8.3, "khi": "CO2", "nhan": true, "hien": "@CO₂", "co_lon": 1.1, "mat": "vui"},
+        {"loai": "phan_tu", "x": -1.25, "z": 0.6, "y": 9.55, "khi": "CH4", "nhan": true, "hien": "@mê", "mat": "vui"},
+        {"loai": "tia_mau", "tu": [-1.35, 4.2, 0.6], "den": [-1.35, 6.45, 0.6], "mau": "#ff4a2a", "bo": 0.5, "bien": 0.09, "mui": true, "luc": "@tia", "trong": 0.7},
+        {"loai": "tia_mau", "tu": [-0.6, 4.2, 0.4], "den": [-0.6, 7.35, 0.4], "mau": "#ff4a2a", "bo": 0.5, "bien": 0.09, "mui": true, "luc": "@tia+0.2", "trong": 0.9}
+      ],
+      "tieng": [
+        {"am": "pop", "luc": "@hơi", "to": 0.7},
+        {"am": "pop", "luc": "@CO₂", "to": 0.7},
+        {"am": "pop", "luc": "@mê", "to": 0.7}
+      ]
+    },
+    {
+      "loi": "Chúng hút nhiệt vào, rồi toả ra khắp mọi hướng, một phần quay ngược về mặt đất.",
+      "canh": "bau_troi",
+      "may": "trung",
+      "nguoi": [
+        {"id": "giao_su", "x": 1.2, "z": 0.6, "y": 5.1, "lam": "chi", "mat": "cuoi", "noi": true, "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "may", "x": 1.2, "z": 0.3, "y": 4.75, "co_lon": 0.62},
+        {"loai": "phan_tu", "x": -0.3, "z": 0.4, "y": 7.7, "khi": "CO2", "mat": "ngac", "co_lon": 1.35},
+        {"loai": "tia_mau", "tu": [-1.9, 5.2, 0.6], "den": [-0.75, 7.1, 0.6], "mau": "#ff4a2a", "bo": 0.45, "bien": 0.09, "mui": true, "luc": "@hút", "trong": 0.4, "an": "@toả"},
+        {"loai": "tia_mau", "tu": [-0.3, 8.3, 0.2], "den": [-0.3, 9.25, 0.2], "mau": "#ff7a3a", "bo": 0.45, "bien": 0.08, "mui": true, "luc": "@toả", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [0.4, 8, 0.2], "den": [1.25, 8.85, 0.2], "mau": "#ff7a3a", "bo": 0.45, "bien": 0.08, "mui": true, "luc": "@toả+0.12", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [-1, 8, 0.2], "den": [-1.7, 8.85, 0.2], "mau": "#ff7a3a", "bo": 0.45, "bien": 0.08, "mui": true, "luc": "@toả+0.24", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [-0.7, 7.05, 0.6], "den": [-1.15, 5.6, 0.6], "mau": "#ff2d1a", "bo": 0.5, "bien": 0.1, "day": 0.055, "mui": true, "luc": "@quay", "trong": 0.6},
+        {"loai": "tia_mau", "tu": [-0.25, 7, 0.6], "den": [-0.2, 5.45, 0.6], "mau": "#ff2d1a", "bo": 0.5, "bien": 0.1, "day": 0.055, "mui": true, "luc": "@quay+0.15", "trong": 0.6}
+      ],
+      "tieng": [
+        {"am": "dap", "luc": "@toả", "to": 0.6},
+        {"am": "vut", "luc": "@quay", "to": 0.7}
+      ]
+    },
+    {
+      "loi": "Giống như đắp chăn vậy: chăn không tạo ra nhiệt, nó chỉ giữ nhiệt lại.",
+      "canh": "phong_ngu",
+      "chuyen": "zoom",
+      "nguoi": [
+        {"id": "na", "x": -1.35, "z": 1, "lam": "om", "mat": "vui"},
+        {"id": "ba_tu", "x": 1.4, "z": 0.9, "lam": "noi", "mat": "cuoi", "noi": true, "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "trai_dat", "x": 0, "z": -1.15, "y": 1.42, "mat": ["vui", "ngu"], "doi": "@không"},
+        {"loai": "chan", "x": 0, "z": -0.9, "roi": "@đắp"}
+      ],
+      "tieng": [
+        {"am": "vut_nhe", "luc": "@đắp", "to": 0.8}
+      ]
+    },
+    {
+      "loi": "Không có tấm chăn ấy, Trái Đất trung bình chỉ khoảng {-18°C|âm mười tám độ}.",
+      "canh": "pho",
+      "troi": [[0, "sang"], ["@không-0.1", "tuyet"]],
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "minh", "x": -1.2, "z": 0.3, "lam": "lanh", "mat": "so"},
+        {"id": "na", "x": 0, "z": 1.1, "lam": "lanh", "mat": "so"},
+        {"id": "ship", "x": 1.2, "z": 0.2, "lam": "lanh", "mat": "met", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "tuyet_roi", "x": 0, "z": 0},
+        {"loai": "tuyet_dong", "x": -1.9, "z": -1.4},
+        {"loai": "bien", "x": 0, "z": 0, "y": 3.1, "chu": "-18°C", "nen": "#dff1ff", "mau": "#2468c8", "luc": "@-18°c", "rong": 1.9, "cao": 0.7}
+      ],
+      "tieng": [
+        {"am": "gio", "to": 0.6, "dai": 4},
+        {"am": "ngan", "luc": "@-18°c", "to": 0.9}
+      ]
+    },
+    {
+      "loi": "Nhờ có nó, ta được khoảng {15°C|mười lăm độ}, vừa đẹp để sống.",
+      "canh": "bien",
+      "chuyen": "mo",
+      "may": ["trung", "rong"],
+      "nguoi": [
+        {"id": "na", "x": 0, "z": 1.1, "lam": "nhay", "mat": "vui"},
+        {"id": "minh", "x": -1.15, "z": 0.4, "lam": "reo", "mat": "vui"},
+        {"id": "co_ut", "x": 1.15, "z": 0.4, "lam": "vay_tay", "mat": "vui", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "bien", "x": 0, "z": 0, "y": 3.1, "chu": "15°C", "nen": "#fff6dc", "mau": "#e06a1c", "luc": "@15°c", "rong": 1.7, "cao": 0.7}
+      ],
+      "tieng": [
+        {"am": "song", "to": 0.4, "ca_canh": true},
+        {"am": "dung", "luc": "@15°c", "to": 0.8}
+      ]
+    },
+    {
+      "loi": "Vấn đề là ta đốt than, dầu và khí, khiến {CO₂|xê ô hai} tăng thêm khoảng một nửa so với trước thời công nghiệp.",
+      "canh": "nha_may",
+      "chuyen": "mo",
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "tho_hai", "x": -1.35, "z": 0.9, "lam": "xuc", "mat": "cuoi"},
+        {"id": "linh", "x": 1.1, "z": 0.9, "lam": [[0, "nghi"], ["@tăng", "so"]], "mat": [[0, "nghi"], ["@tăng", "so"]], "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "dong_than", "x": -0.15, "z": 0.8},
+        {"loai": "o_to", "x": 0.35, "z": -1.7, "co_lon": 1.1, "mau": "#3f86dd"},
+        {"loai": "khoi", "x": -0.6, "z": -1.7, "y": 0.3, "co_lon": 0.55, "gio": -1},
+        {"loai": "phan_tu", "x": -1.2, "z": -0.6, "y": 3.2, "khi": "CO2", "hien": "@CO₂", "mat": "vui", "co_lon": 0.9},
+        {"loai": "phan_tu", "x": 0.1, "z": -0.6, "y": 3.75, "khi": "CO2", "nhan": true, "hien": "@CO₂+0.15", "mat": "vui"},
+        {"loai": "phan_tu", "x": 1.25, "z": -0.6, "y": 3.2, "khi": "CO2", "hien": "@tăng", "mat": "vui", "co_lon": 0.9}
+      ],
+      "tieng": [
+        {"am": "cuoc", "luc": 0.5, "to": 0.5},
+        {"am": "cuoc", "luc": 1.9, "to": 0.45},
+        {"am": "pop", "luc": "@CO₂", "to": 0.6},
+        {"am": "pop", "luc": "@tăng", "to": 0.6}
+      ]
+    },
+    {
+      "loi": "Tấm chăn dày thêm, nhiệt khó thoát ra hơn, nên Trái Đất nóng dần lên.",
+      "canh": "vu_tru",
+      "chuyen": "zoom",
+      "rung": 0.05,
+      "nguoi": [
+        {"id": "giao_su", "x": 1.25, "z": 1, "y": -2.1, "lam": "nong", "mat": "met", "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "trai_dat", "x": -0.2, "z": 0, "y": 0.75, "r": 0.95, "mat": ["buon", "nong"], "doi": "@nóng-0.6"},
+        {"loai": "khi_quyen", "x": -0.2, "z": 0, "y": 0.75, "r": 0.95, "lop": [1, 5], "luc": "@dày", "trong": 1.4, "mau": "#ff9a5c"},
+        {"loai": "tia_mau", "tu": [0.3, 1.55, 0.6], "den": [0.58, 2, 0.6], "mau": "#ff4a2a", "bo": 0.35, "bien": 0.07, "mui": true, "luc": "@nhiệt", "trong": 0.4},
+        {"loai": "tia_mau", "tu": [0.62, 2, 0.7], "den": [0.82, 1.3, 0.7], "mau": "#ff2d1a", "bo": 0.35, "bien": 0.07, "mui": true, "luc": "@thoát", "trong": 0.4}
+      ],
+      "tieng": [
+        {"am": "uych", "luc": "@dày", "to": 0.5},
+        {"am": "uych", "luc": "@dày+0.45", "to": 0.55},
+        {"am": "uych", "luc": "@dày+0.9", "to": 0.6}
+      ]
+    },
+    {
+      "loi": "Băng tan, nước biển dâng, nắng nóng gay gắt hơn.",
+      "canh": "bien",
+      "troi": [[0, "sang"], ["@nắng", "nong"]],
+      "chuyen": "mo",
+      "nguoi": [
+        {"id": "minh", "x": -1, "z": 0.7, "lam": [[0, "so"], ["@nắng", "nong"]], "mat": [[0, "so"], ["@nắng", "met"]]},
+        {"id": "ba_tu", "x": 1.05, "z": 0.7, "lam": [[0, "so"], ["@nắng", "nong"]], "mat": [[0, "ngac"], ["@nắng", "met"]], "quay": -1}
+      ],
+      "do_vat": [
+        {"loai": "nuoc", "x": 0, "z": 0, "cao": [0, 0.45], "luc": "@dâng"},
+        {"loai": "canh_cut", "x": 0, "z": 0.9, "y": 0.35}
+      ],
+      "tieng": [
+        {"am": "toe_nuoc", "luc": "@nước", "to": 0.6},
+        {"am": "song", "to": 0.5, "ca_canh": true}
+      ]
+    },
+    {
+      "loi": "Vậy nên, hiệu ứng nhà kính không xấu. Chỉ xấu, khi ta làm nó quá tay.",
+      "canh": "lang",
+      "chuyen": "mo",
+      "nghi": 0.9,
+      "may": ["rong", "trung"],
+      "nguoi": [
+        {"id": "bac_ba", "x": 1.25, "z": 0.3, "lam": "noi", "mat": "vui", "noi": true, "quay": -1},
+        {"id": "na", "x": 0, "z": 1.1, "lam": [[0, "dung"], ["@quá", "nhun_vai"]], "mat": "vui"},
+        {"id": "giao_su", "x": -1.2, "z": 0.3, "lam": "cam_bien", "chu": "VỪA ĐỦ!", "mat": "cuoi"}
+      ],
+      "do_vat": [
+        {"loai": "nha_kinh", "x": 0, "z": -3.4},
+        {"loai": "mat_troi", "x": -0.9, "z": -14, "y": 8.6, "r": 1.1, "mat": "vui"}
+      ],
+      "tieng": [
+        {"am": "chim", "to": 0.3, "ca_canh": true},
+        {"am": "tada", "luc": "@tay", "to": 0.6}
+      ]
+    }
+  ]
+}
