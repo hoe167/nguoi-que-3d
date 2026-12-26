@@ -174,7 +174,7 @@ Thêm hẳn nhân vật, đạo cụ, bối cảnh mới: xem [workflows/3-mo-ro
 | "npm" không được nhận ra | Chưa cài Node.js, hoặc chưa mở lại cửa sổ lệnh sau khi cài |
 | "running scripts is disabled" trong PowerShell | Gõ `npm.cmd` thay cho `npm` |
 | ffmpeg ghi LỖI dù vừa cài | Đóng cửa sổ lệnh, mở lại rồi chạy `1-Kiem-Tra-May.bat` |
-| "Chưa có Python 3.10 đến 3.13" | Chạy `winget install Python.Python.3.12` rồi chạy lại `0-Cai-Dat.bat` |
+| "Chưa có Python 3.12 hoặc 3.13" | Chạy `winget install Python.Python.3.12` rồi chạy lại `0-Cai-Dat.bat` |
 | "Kịch bản chưa đúng" | Đọc dòng dưới, lệnh ghi rõ cảnh nào sai và các mã đang có |
 | "Không đọc được kich-ban.json" | Thiếu dấu phẩy hoặc ngoặc. Mở bằng VS Code để thấy chỗ gạch đỏ |
 | Tải mô hình giọng bị đứt | Chạy lại lệnh cũ, phần đã tải được giữ |

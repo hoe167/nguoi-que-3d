@@ -21,7 +21,7 @@ Bộ dựng clip dọc 1080 x 1920 với nhân vật người que phẳng đứn
 
 ## Cài đặt
 
-Cần [Node.js](https://nodejs.org) 20 trở lên, Python 3.10 đến 3.13, ffmpeg, và khoảng 4 GB ổ đĩa trống. Trên Windows có thể cài cả ba bằng:
+Cần [Node.js](https://nodejs.org) 20 trở lên, Python 3.12 hoặc 3.13, ffmpeg, và khoảng 4 GB ổ đĩa trống. Trên Windows có thể cài cả ba bằng:
 
 ```powershell
 winget install OpenJS.NodeJS.LTS
