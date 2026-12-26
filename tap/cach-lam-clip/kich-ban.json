@@ -616,7 +616,7 @@
       "loi": "Toàn bộ quy trình này đã được gói thành một bộ dựng clip.",
       "chuyen": "mo",
       "ui": [
-        {"loai": "danh_sach", "chu": "Bộ dựng clip", "phu": "Người que trong thế giới 3D", "muc": [{"chu": "Kịch bản, giọng đọc", "icon": "but", "luc": 0.3},{"chu": "12 nhân vật sẵn", "icon": "nhom", "luc": 0.8},{"chu": "9 bối cảnh 3D", "icon": "nha", "luc": 1.3},{"chu": "Nhạc và phụ đề", "icon": "am", "luc": 1.8}]},
+        {"loai": "danh_sach", "chu": "Bộ dựng clip", "phu": "Người que trong thế giới 3D", "muc": [{"chu": "Kịch bản, giọng đọc", "icon": "but", "luc": 0.3},{"chu": "11 nhân vật sẵn", "icon": "nhom", "luc": 0.8},{"chu": "9 bối cảnh 3D", "icon": "nha", "luc": 1.3},{"chu": "Nhạc và phụ đề", "icon": "am", "luc": 1.8}]},
         {"loai": "the", "chu": "Gói trọn quy trình", "icon": "tich", "luc": "@gói"}
       ]
     },
